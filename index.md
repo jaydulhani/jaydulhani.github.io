@@ -34,8 +34,10 @@ dataset all the way to a deployed system that people rely on.
 
 ## Education
 
-- **KAIST**: M.Sc. Mechanical Engineering (computational physics)
-- **IIT Guwahati**: B.Tech. Mechanical Engineering
+I trained as an engineer at IIT Guwahati and KAIST, where my graduate work focused on computational
+physics, and have also studied and done research at UNSW Sydney, Seoul National University and
+IIM Raipur. That mix of engineering, quantitative research and business training shapes how I
+approach ML: rigorous models, built for real decisions.
 
 ## Writing
 
