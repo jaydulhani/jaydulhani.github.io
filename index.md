@@ -35,8 +35,8 @@ dataset all the way to a deployed system that people rely on.
 ## Education
 
 I studied engineering at IIT Guwahati (B.Tech., 2013), including a practicum exchange at UNSW Sydney
-in 2011 and an internship at Seoul National University, and earned an M.Sc. in Engineering at KAIST (2016), where my research focused on computational
-physics. I also completed the Advanced Certificate Program in Entrepreneurship at IIM Raipur.
+in 2011 and an internship at Seoul National University, and earned an M.Sc. in Engineering at
+KAIST (2016), where my research focused on computational physics. I also completed the 18-month Advanced Certificate Program in Entrepreneurship at IIM Raipur.
 
 ## Writing
 
