@@ -34,10 +34,9 @@ dataset all the way to a deployed system that people rely on.
 
 ## Education
 
-I trained as an engineer at IIT Guwahati and KAIST, where my graduate work focused on computational
-physics, and have also studied and done research at UNSW Sydney, Seoul National University and
-IIM Raipur. That mix of engineering, quantitative research and business training shapes how I
-approach ML: rigorous models, built for real decisions.
+I studied engineering at IIT Guwahati (B.Tech., 2013), including a practicum exchange at UNSW Sydney
+in 2011, and earned an M.Sc. in Engineering at KAIST (2016), where my research focused on computational
+physics. I also completed the Advanced Certificate Program in Entrepreneurship at IIM Raipur.
 
 ## Writing
 
